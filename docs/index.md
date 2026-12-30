@@ -2,13 +2,13 @@
 
 ## Latest
 
-- **Version**: 13.4.6
-- **Date**: 2026-12-08 01:00:11 UTC
-- **SHA256**: `aea96bd8cbd9149009215cace1f98665e52b7d46967ca2e1a29e57967a241520`
+- **Version**: 13.5.0
+- **Date**: 2026-12-30 23:16:41 UTC
+- **SHA256**: `6c14dc1eaea56bb7bd042ec89b97cec667a442caffb85225686c2e8be6e59be9`
 - **Download**:
-  - Github: [https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.6/app.apk](https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.6/app.apk)
-  - Mirror 1 (gh-proxy): [https://gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.6/app.apk](https://gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.6/app.apk)
-  - Mirror 2 (axisnow): [https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.6/app.apk](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.6/app.apk)
+  - Github: [https://github.com/GoodSoftwares/Telegram/releases/download/v13.5.0/app.apk](https://github.com/GoodSoftwares/Telegram/releases/download/v13.5.0/app.apk)
+  - Mirror 1 (gh-proxy): [https://gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.5.0/app.apk](https://gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.5.0/app.apk)
+  - Mirror 2 (axisnow): [https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.5.0/app.apk](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.5.0/app.apk)
 
 > [!WARNING]
 > **Always check the SHA256 before installing.**
@@ -19,6 +19,7 @@
 
 | Version | SHA256 | Update Time | Download |
 |---------|--------|-------------|----------|
+| 13.5.0 | `6c14dc1eaea56bb7bd042ec89b97cec667a442caffb85225686c2e8be6e59be9` | 2026-12-30 23:16:41 UTC | [Github](https://github.com/GoodSoftwares/Telegram/releases/download/v13.5.0/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.5.0/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.5.0/app.apk) |
 | 13.4.6 | `aea96bd8cbd9149009215cace1f98665e52b7d46967ca2e1a29e57967a241520` | 2026-12-08 01:00:11 UTC | [Github](https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.6/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.6/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.6/app.apk) |
 | 13.4.4 | `3c4639d6ab9b0d7ef77131b0a6a1541a3629ce33a9cc92701209a157cc99d7b9` | 2026-12-04 20:08:06 UTC | [Github](https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.4/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.4/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.4/app.apk) |
 | 13.4.3 | `47b9e566892ce70e25002c64012400d80d088a8e857fb4a59f7e71e101a012e9` | 2026-12-03 14:13:32 UTC | [Github](https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.3/app.apk) <br> [Mirror 1 (gh-proxy)](https://gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.3/app.apk) <br> [Mirror 2 (axisnow)](https://axisnow.gh-proxy.org/https://github.com/GoodSoftwares/Telegram/releases/download/v13.4.3/app.apk) |
